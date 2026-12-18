@@ -26,24 +26,25 @@
 ## 🛠️ Skills
 
 **Programming Languages**
-- C
 - Python
+- C
 
-**Web Technologies**
-- HTML
-- CSS
+**Backend & Web Technologies**
+- Django 5 & Django REST Framework
+- HTML & CSS
 
-**Tools & Concepts**
-- Git & GitHub
-- Basic Data Structures
-- Problem Solving
+**Databases, DevOps & Tools**
+- PostgreSQL & SQLite
+- Docker & Docker Compose
+- Git, GitHub & GitHub Actions (CI/CD)
+- pytest & OpenAPI/Swagger
 
 ---
 
 ## 📂 Projects
 
-🔹 **Student Management System**  
-A project focused on managing student records using programming concepts.
+🔹 **[Student Management System](https://github.com/ashishponkiya/Student_Management_System)**  
+A production-grade full-stack student and course management system built with Django 5, DRF, PostgreSQL, Docker, and GitHub Actions CI/CD — featuring RBAC, JWT authentication, OpenAPI docs, and 93%+ test coverage.
 
 🔹 **HTML Practice Projects**  
 Static websites built to understand structure and styling.
@@ -57,12 +58,6 @@ Static websites built to understand structure and styling.
 ![Ashish's GitHub stats](https://github-readme-stats.vercel.app/api?username=ashishponkiya&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ashishponkiya&layout=compact&theme=tokyonight)
-
----
-
-## 🐍 Contribution Activity
-
-![GitHub Snake](https://github.com/ashishponkiya/ashishponkiya/blob/output/github-contribution-grid-snake.svg)
 
 ---
 
